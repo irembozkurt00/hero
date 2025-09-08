@@ -1,0 +1,77 @@
+body{
+    font-family: 'Montserrat';font-size: 22px;
+    
+}
+
+.hero{
+    width: 1470px;
+    height: 692px;
+    background-image: url(../img/Image\ \(2\).png);
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: auto;
+    padding-left: 165px;
+    padding-right: 165px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.h2 {
+    font-size: 60px;
+    font-weight: 700px;
+    line-height: 70px;
+    margin-bottom: 12px;
+}
+
+.label{
+    margin-top: 24px;
+    margin-bottom: 32px;
+    font-size: 24px;
+    color: #C4C4C4;
+    font-weight: bold;
+    line-height: 34px;
+}
+
+.label strong{
+    font-size: 40px;
+    color: #212121;
+    font-weight: bold;
+    line-height: 48px;
+}
+
+
+
+.h5{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    
+}
+
+.metin{
+    width: 459px;
+    padding-top: 58px;
+    
+    
+}
+
+.buton {
+    width: 281px;
+    height: 64px;
+    font-weight: 600px;
+    border-radius: 3px;
+    background-color: #0D6EFD;
+    color: #ffff;
+    stroke: none;
+    border: none;
+    font-family: 'Montserrat'; font-size: 23px;
+    
+    
+}
